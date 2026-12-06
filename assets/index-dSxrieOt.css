@@ -6,10 +6,10 @@ body{background:#092c2d;color:#f7eacb}
 #root [data-loc$="Home.tsx:31"]{background:#092c2d!important}
 #root nav,#root footer{background:linear-gradient(110deg,#071f20,#123c35)!important}
 #root [data-loc$="Home.tsx:38"]{background:linear-gradient(90deg,rgba(4,28,27,.88),rgba(7,44,39,.35),rgba(4,28,27,.65))!important}
-#root [data-loc$="Home.tsx:36"]{background-color:#123b35;min-height:85svh}
+#root [data-loc$="Home.tsx:36"]{background-color:#123b35;}
 #root [data-loc$="Home.tsx:36"] h1{background:linear-gradient(120deg,#fff2c9,#e7c66e,#c6a35a)!important;background-clip:text!important;-webkit-background-clip:text!important;-webkit-text-fill-color:transparent!important}
-#root [data-loc$="Home.tsx:52"]{color:#e7c66e!important;font-family:'Cinzel Decorative',serif!important;letter-spacing:.025em}
-#root [data-loc$="Home.tsx:53"]{color:#f7eacb!important;font-family:Georgia,serif;font-size:clamp(1.05rem,2vw,1.35rem);line-height:1.7}
+#root [data-loc$="Home.tsx:52"]{color:#e7c66e!important;}
+#root [data-loc$="Home.tsx:53"]{color:#f7eacb!important;}
 #root .enchanted-card{background:linear-gradient(145deg,rgba(25,75,67,.94),rgba(9,44,45,.96))!important;border:1px solid #a58c50!important;box-shadow:0 8px 30px #031b1a55}
 #root .magic-btn{background:linear-gradient(120deg,#f1d58b,#c6a35a)!important;color:#092c2d!important;border:1px solid #f7eacb!important;box-shadow:0 0 22px #e7c66e33}
 #root .magic-btn-outline{color:#f7eacb!important;border-color:#e7c66e!important;background:#092c2d88!important}
@@ -18,4 +18,4 @@ body{background:#092c2d;color:#f7eacb}
 #root [data-loc$="Home.tsx:36"]::after{content:"";position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(circle,#f8d879 0 1px,transparent 3px),radial-gradient(circle,#f8d879 0 1px,transparent 4px);background-size:113px 157px,191px 137px;background-position:13px 32px,80px 90px;opacity:.4;animation:woodland-glimmer 8s ease-in-out infinite alternate}
 @keyframes woodland-glimmer{to{opacity:.7;transform:translateY(-8px)}}
 @media(prefers-reduced-motion:reduce){#root [data-loc$="Home.tsx:36"]::after{animation:none}}
-@media(max-width:640px){#root [data-loc$="Home.tsx:36"]{min-height:80svh;background-position:center!important}#root [data-loc$="Home.tsx:52"]{font-size:1.2rem}}
+
